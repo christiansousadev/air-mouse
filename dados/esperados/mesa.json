@@ -1,0 +1,11 @@
+{
+  "cliques": 1,
+  "arrastos": 1,
+  "passos": 3,
+  "cartao": [
+    800,
+    450
+  ],
+  "pausado": true,
+  "pressionado": false
+}
